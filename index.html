@@ -1523,6 +1523,75 @@
                         <li><a onclick="showSection('recursos'); closeMenuMobile();">Guía: Primeros pasos después del diagnóstico</a></li>
                         <li><a onclick="showSection('recursos'); closeMenuMobile();">¿Dónde hacerte el test?</a></li>
                     </ul>
+                    <!-- Sección: Recursos -->
+        <section id="recursos" class="collapsible-section">
+            <div class="section-heading">Recursos Clave</div>
+            <div class="resources-grid">
+                <a href="https://drive.google.com/file/d/1wpwT5cyRp21HMYiUjf-N0wOl1kDS2zA4/view?usp=sharing" target="_blank" class="resource-card">
+                    <div>
+                        <h4>Guía: Primeros pasos después del diagnóstico</h4>
+                        <p>Una herramienta de orientación y acompañamiento con información esencial sobre el proceso posterior al resultado positivo.</p>
+                    </div>
+                    <span>Descargar PDF ↗</span>
+                </a>
+                <a href="https://buenosaires.gob.ar/gcaba_historico/test-de-vih-y-sifilis-y-centros-de-testeo-0" target="_blank" class="resource-card">
+                    <div>
+                        <h4>¿Dónde hacerte el test de VIH?</h4>
+                        <p>Centros de testeo y asesoramiento en CABA para realizarte la prueba de forma rápida, gratuita y confidencial.</p>
+                    </div>
+                    <span>Acceder ↗</span>
+                </a>
+            </div>
+
+            <div class="section-heading" style="margin-top: 35px;">Organizaciones Civiles y Redes de Acompañamiento</div>
+            <p style="margin-top: 0; margin-bottom: 20px; color: #f0d8cd; font-size: 14px; line-height: 1.6;">
+                Si recibiste un diagnóstico positivo o buscás orientación, contención entre pares o espacios gratuitos en Argentina, estas organizaciones y redes ofrecen acompañamiento y recursos:
+            </p>
+            <div class="resources-grid">
+                <a href="https://www.instagram.com/ciclo.positivo/" target="_blank" class="resource-card">
+                    <div>
+                        <h4>Asociación Civil Ciclo Positivo</h4>
+                        <p>Acompañamiento entre pares, activismo y comunicación clara para derribar el estigma en torno al VIH y difundir información como I=I.</p>
+                    </div>
+                    <span>Ver Instagram ↗</span>
+                </a>
+                <a href="https://www.instagram.com/rajap.arg/" target="_blank" class="resource-card">
+                    <div>
+                        <h4>RAJAP (Red Argentina de Jóvenes y Adolescentes Positivos)</h4>
+                        <p>Red federal de jóvenes y adolescentes viviendo con VIH con grupos de pares, contención y defensa de derechos en todo el país.</p>
+                    </div>
+                    <span>Ver Instagram ↗</span>
+                </a>
+                <a href="https://www.huesped.org.ar" target="_blank" class="resource-card">
+                    <div>
+                        <h4>Fundación Huésped</h4>
+                        <p>Orientación gratuita, asesoramiento legal y psicosocial, testeo e información médica accesible. Línea gratuita: 0800-222-4837.</p>
+                    </div>
+                    <span>Acceder ↗</span>
+                </a>
+                <a href="https://ahfargentina.com/" target="_blank" class="resource-card">
+                    <div>
+                        <h4>AHF Argentina</h4>
+                        <p>Testeo rápido, gratuito y confidencial, consejería y vinculación directa al sistema de salud para atención y tratamiento.</p>
+                    </div>
+                    <span>Acceder ↗</span>
+                </a>
+                <a href="https://www.nexo.org" target="_blank" class="resource-card">
+                    <div>
+                        <h4>Nexo Asociación Civil</h4>
+                        <p>Atención clínica, acompañamiento psicológico, asesoramiento integral y espacios comunitarios de salud sexual y prevención.</p>
+                    </div>
+                    <span>Acceder ↗</span>
+                </a>
+                <a href="tel:08003333444" class="resource-card">
+                    <div>
+                        <h4>Línea Salud Sexual y Grupos Hospitalarios</h4>
+                        <p>Línea nacional gratuita y confidencial: 0800-333-3444. También funcionan grupos de pares en hospitales públicos como el Tornú, Muñiz, Ramos Mejía y Fernández.</p>
+                    </div>
+                    <span>Llamar al 0800 ↗</span>
+                </a>
+            </div>
+        </section>
                 </div>
 
                 <a href="https://instagram.com/red.psicosexual" target="_blank" class="insta-btn" onclick="closeMenuMobile()" style="display: inline-flex; align-items: center; justify-content: center;">
@@ -2015,8 +2084,7 @@ Complemento mi formación académica con una Diplomatura en TDAH en Fundación F
                     <button class="vih-tab-btn" draggable="true" ondragstart="drag(event)" onclick="openTab('tab-ii')" data-target="tab-ii">I = I</button>
                     <button class="vih-tab-btn" draggable="true" ondragstart="drag(event)" onclick="openTab('tab-prep')" data-target="tab-prep">Prevención combinada</button>
                     <button class="vih-tab-btn" draggable="true" ondragstart="drag(event)" onclick="openTab('tab-ley')" data-target="tab-ley">Ley de VIH</button>
-<button class="vih-tab-btn" draggable="true" ondragstart="drag(event)" onclick="openTab('tab-ley')" data-target="tab-ley">Ley de VIH</button>
-                    <button class="vih-tab-btn" onclick="showSection('organizaciones')">Organizaciones Civiles ↗</button>
+
                 </div>
 
                 <div class="vih-content-wrapper">
@@ -2170,59 +2238,7 @@ Complemento mi formación académica con una Diplomatura en TDAH en Fundación F
                 </div>
             </div>
         </section>
-<!-- Sección: Organizaciones Civiles (Oculta hasta tocar el botón) -->
-        <section id="organizaciones" class="collapsible-section">
-            <div class="section-heading">Organizaciones Civiles y Redes de Acompañamiento</div>
-            <div class="salud-sexual-container">
-                <p style="margin-top: 0; margin-bottom: 25px; color: #f0d8cd; font-size: 14px; line-height: 1.6;">
-                    Si recibiste un diagnóstico positivo o buscás orientación, contención entre pares o espacios gratuitos en Argentina, estas organizaciones y redes ofrecen acompañamiento y recursos:
-                </p>
-                <div class="resources-grid">
-                    <a href="https://www.instagram.com/ciclo.positivo/" target="_blank" class="resource-card">
-                        <div>
-                            <h4>Asociación Civil Ciclo Positivo</h4>
-                            <p>Acompañamiento entre pares, activismo y comunicación clara para derribar el estigma en torno al VIH y difundir información como I=I.</p>
-                        </div>
-                        <span>Ver Instagram ↗</span>
-                    </a>
-                    <a href="https://www.instagram.com/rajap.arg/" target="_blank" class="resource-card">
-                        <div>
-                            <h4>RAJAP (Red Argentina de Jóvenes y Adolescentes Positivos)</h4>
-                            <p>Red federal de jóvenes y adolescentes viviendo con VIH con grupos de pares, contención y defensa de derechos en todo el país.</p>
-                        </div>
-                        <span>Ver Instagram ↗</span>
-                    </a>
-                    <a href="https://www.huesped.org.ar" target="_blank" class="resource-card">
-                        <div>
-                            <h4>Fundación Huésped</h4>
-                            <p>Orientación gratuita, asesoramiento legal y psicosocial, testeo e información médica accesible. Línea gratuita: 0800-222-4837.</p>
-                        </div>
-                        <span>Acceder ↗</span>
-                    </a>
-                    <a href="https://ahfargentina.com/" target="_blank" class="resource-card">
-                        <div>
-                            <h4>AHF Argentina</h4>
-                            <p>Testeo rápido, gratuito y confidencial, consejería y vinculación directa al sistema de salud para atención y tratamiento.</p>
-                        </div>
-                        <span>Acceder ↗</span>
-                    </a>
-                    <a href="https://www.nexo.org" target="_blank" class="resource-card">
-                        <div>
-                            <h4>Nexo Asociación Civil</h4>
-                            <p>Atención clínica, acompañamiento psicológico, asesoramiento integral y espacios comunitarios de salud sexual y prevención.</p>
-                        </div>
-                        <span>Acceder ↗</span>
-                    </a>
-                    <a href="tel:08003333444" class="resource-card">
-                        <div>
-                            <h4>Línea Salud Sexual y Grupos Hospitalarios</h4>
-                            <p>Línea nacional gratuita y confidencial: 0800-333-3444. También funcionan grupos de pares en hospitales públicos como el Tornú, Muñiz, Ramos Mejía y Fernández.</p>
-                        </div>
-                        <span>Llamar al 0800 ↗</span>
-                    </a>
-                </div>
-            </div>
-        </section>
+
         <!-- Sección: Recursos -->
         <section id="recursos" class="collapsible-section">
             <div class="section-heading">Recursos Clave</div>
